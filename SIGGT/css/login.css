@@ -1,0 +1,291 @@
+/* Login Page Styles */
+.login-body {
+  background-color: #f5f8fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Roboto", sans-serif;
+}
+
+.login-container {
+  display: flex;
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+  align-items: flex-start; /* Align to top */
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Login Card */
+.login-card {
+  background: white;
+  width: 380px;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex-shrink: 0;
+  height: fit-content;
+}
+
+.logo-container {
+  margin-bottom: 10px;
+}
+
+.logo-img {
+  height: 70px;
+  width: auto;
+}
+
+.university-text {
+  font-size: 0.9rem;
+  color: #b71c1c; /* University Name often dark red or neutral, image looks dark blue/black but UNAM logo has colors. Let's use Dark Blue/Purple from image context */
+  color: #1a237e;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.login-heading {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #283593; /* Slightly lighter blue than univ text */
+  margin-bottom: 2rem;
+  line-height: 1.3;
+}
+
+.login-form {
+  width: 100%;
+  text-align: left;
+}
+
+.input-group {
+  margin-bottom: 1.2rem;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.85rem;
+  color: #546e7a;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+/* Input Styles */
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  border: 1px solid #e0e0e0;
+  border-radius: 25px; /* Pill shape */
+  background-color: #fff;
+  transition: border-color 0.3s;
+  overflow: hidden;
+}
+
+.input-wrapper:focus-within {
+  border-color: #1a237e;
+  box-shadow: 0 0 0 2px rgba(26, 35, 126, 0.1);
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 18px;
+  border: none;
+  font-size: 0.95rem;
+  color: #333;
+  outline: none;
+  background: transparent;
+}
+
+.input-wrapper input::placeholder {
+  color: #b0bec5;
+}
+
+/* Password Toggle */
+.toggle-password-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 15px;
+  height: 100%;
+  cursor: pointer;
+  background-color: transparent; /* Seamless look */
+}
+
+.toggle-password-wrapper i {
+  color: #90a4ae;
+  font-size: 1.1rem;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  background-color: #0d47a1; /* Strong Blue */
+  color: white;
+  font-weight: 700;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(13, 71, 161, 0.2);
+  transition: background 0.3s;
+  margin-top: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.btn-login:hover {
+  background-color: #1565c0;
+}
+
+.forgot-container {
+  text-align: center;
+}
+
+.forgot-pass {
+  color: #1565c0;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.error-msg {
+  color: #d32f2f;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+/* Info Directory Card */
+.info-card {
+  flex: 1;
+  min-width: 500px;
+  max-width: 700px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  height: fit-content;
+  align-self: flex-start;
+}
+
+.info-header {
+  background: #fff;
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-header h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+}
+
+.directory-table {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.table-header {
+  background-color: #0d47a1; /* Header Blue */
+  color: white;
+  display: flex;
+  padding: 12px 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.th-1,
+.col-1 {
+  flex: 1.2; /* Left column slightly wider for questions */
+  padding-right: 15px;
+}
+.th-2,
+.col-2 {
+  flex: 1;
+  padding-left: 15px;
+}
+
+.table-row {
+  display: flex;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 20px;
+  font-size: 0.85rem;
+  color: #455a64;
+  line-height: 1.6;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.col-1 {
+  border-right: 1px solid #f0f0f0;
+}
+
+/* List Styles */
+ul.duda-list,
+ul.escuela-list {
+  margin: 0;
+  padding-left: 18px; /* Tighter padding */
+}
+
+ul.duda-list li,
+ul.escuela-list li {
+  margin-bottom: 6px;
+}
+
+.contact-info strong {
+  display: block;
+  color: #263238;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.contact-info p {
+  margin: 0 0 4px 0;
+  color: #455a64;
+}
+
+/* Specific styling for the school list on the right */
+.escuela-list {
+  list-style-type: none; /* No bullets for schools list ideally, or small ones */
+  padding-left: 0;
+}
+.escuela-list li {
+  margin-bottom: 4px;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 950px) {
+  .login-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .info-card {
+    width: 100%;
+    min-width: auto;
+    max-width: 500px;
+  }
+  .table-row {
+    flex-direction: column;
+  }
+  .col-1 {
+    border-right: none;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+  }
+  .col-2 {
+    padding-left: 0;
+  }
+}
